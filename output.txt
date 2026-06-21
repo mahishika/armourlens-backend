@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/mahishikachanana/Downloads/armourlens-backend/test_armoriq.py", line 36, in <module>
+    captured = scoped.capture_plan(
+               ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ArmorIQUserScope' object has no attribute 'capture_plan'
+Key loaded: ak_live_e4151de... (length=72)
+✓ Client created successfully
+✓ Scoped to user
+
+========== FULL ERROR ==========
+Type: AttributeError
+Message: 'ArmorIQUserScope' object has no attribute 'capture_plan'
+
+--- Full traceback ---
+=================================
