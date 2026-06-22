@@ -2,7 +2,7 @@
 
 AI-powered Digital Trust Agent that scans content (text or URLs) through a multi-agent pipeline to detect scams, misinformation, malware links, and emotional manipulation.
 
-Built for NeuroX Hackathon (Gurugram, Masters' Union CDS Campus).
+
 
 ## Features
 
