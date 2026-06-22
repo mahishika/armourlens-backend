@@ -104,4 +104,4 @@ See `.env.example` for the full template. Never commit real values.
 
 ## Author
 
-Mahishika Chanana
+Mahishika Chanana, btech it
